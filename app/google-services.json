@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "243288021534",
+    "project_id": "securitas-eb13e",
+    "storage_bucket": "securitas-eb13e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243288021534:android:e2dc3e28920668fc8d2c0f",
+        "android_client_info": {
+          "package_name": "com.hackerz.securitas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-s0pvaJSFxLw18HU7OpM3ClTum-bsUS4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

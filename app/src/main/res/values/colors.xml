@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Exact colors from your image -->
+    <color name="bg_mint_light">#F8FFF9</color>
+    <color name="bg_mint_dark">#D5F5E3</color>
+    <color name="securitas_navy">#1D2B4D</color>
+    <color name="securitas_red_dark">#8B1D1D</color>
+</resources>
